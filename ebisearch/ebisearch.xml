@@ -2,9 +2,9 @@
 <database>
   <name>Sage Bionetworks Synapse</name>
   <description>Datasets available via Synapse, the Sage Bionetworks data sharing platform</description>
-  <release>2026-11-24</release>
-  <release_date>2026-11-24</release_date>
-  <entry_count>2685</entry_count>
+  <release>2026-12-02</release>
+  <release_date>2026-12-02</release_date>
+  <entry_count>2694</entry_count>
   <entries>
     <entry id="syn10003873">
       <name>pcawg-3.gene.fusions.V1.tsv.gz</name>
@@ -2878,6 +2878,7 @@
         <ref dbname="PMC" dbkey="PMC10643363" />
         <ref dbname="PMC" dbkey="PMC10842829" />
         <ref dbname="PMC" dbkey="PMC13184528" />
+        <ref dbname="PMC" dbkey="PMC13742611" />
         <ref dbname="PMC" dbkey="PMC6443102" />
         <ref dbname="PMC" dbkey="PMC7442395" />
         <ref dbname="PMC" dbkey="PMC8178202" />
@@ -3917,6 +3918,7 @@
         <date type="submission" value="2018-08-24" />
       </dates>
       <cross_references>
+        <ref dbname="PMC" dbkey="PMC13779242" />
         <ref dbname="PMC" dbkey="PMC7388065" />
         <ref dbname="PMC" dbkey="PMC9531903" />
       </cross_references>
@@ -5336,6 +5338,7 @@
         <ref dbname="PMC" dbkey="PMC12969137" />
         <ref dbname="PMC" dbkey="PMC13629437" />
         <ref dbname="PMC" dbkey="PMC13743201" />
+        <ref dbname="PMC" dbkey="PMC13779288" />
         <ref dbname="PMC" dbkey="PMC7212865" />
         <ref dbname="PMC" dbkey="PMC9117816" />
         <ref dbname="PMC" dbkey="PMC9913094" />
@@ -7209,6 +7212,20 @@
       <additional_fields>
         <field name="repository">Synapse</field>
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn18508419</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn18516497">
+      <name>FASTQ</name>
+      <description>FASTQ</description>
+      <dates>
+        <date type="submission" value="2019-04-22" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13793509" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn18516497</field>
       </additional_fields>
     </entry>
     <entry id="syn1855816">
@@ -14641,6 +14658,7 @@
         <ref dbname="PMC" dbkey="PMC12697720" />
         <ref dbname="PMC" dbkey="PMC13068160" />
         <ref dbname="PMC" dbkey="PMC13569991" />
+        <ref dbname="PMC" dbkey="PMC13794127" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -16208,6 +16226,7 @@
       <cross_references>
         <ref dbname="PMC" dbkey="PMC12824624" />
         <ref dbname="PMC" dbkey="PMC13619633" />
+        <ref dbname="PMC" dbkey="PMC13779137" />
         <ref dbname="PMC" dbkey="PMC9547946" />
       </cross_references>
       <additional_fields>
@@ -17261,6 +17280,7 @@
         <ref dbname="PMC" dbkey="PMC12485691" />
         <ref dbname="PMC" dbkey="PMC13244359" />
         <ref dbname="PMC" dbkey="PMC13548858" />
+        <ref dbname="PMC" dbkey="PMC13779293" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -17471,6 +17491,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC10639075" />
+        <ref dbname="PMC" dbkey="PMC13779137" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -17507,6 +17528,7 @@
         <ref dbname="PMC" dbkey="PMC12571902" />
         <ref dbname="PMC" dbkey="PMC13187524" />
         <ref dbname="PMC" dbkey="PMC13232378" />
+        <ref dbname="PMC" dbkey="PMC13799337" />
         <ref dbname="PMC" dbkey="PMC9388367" />
       </cross_references>
       <additional_fields>
@@ -17557,6 +17579,7 @@
         <ref dbname="PMC" dbkey="PMC13738395" />
         <ref dbname="PMC" dbkey="PMC13738548" />
         <ref dbname="PMC" dbkey="PMC13748584" />
+        <ref dbname="PMC" dbkey="PMC13814252" />
       </cross_references>
       <additional_fields>
         <field name="repository">AD Knowledge Portal</field>
@@ -18591,6 +18614,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC10547713" />
+        <ref dbname="PMC" dbkey="PMC13754918" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -18798,6 +18822,7 @@
         <ref dbname="PMC" dbkey="PMC13524914" />
         <ref dbname="PMC" dbkey="PMC13644755" />
         <ref dbname="PMC" dbkey="PMC13674685" />
+        <ref dbname="PMC" dbkey="PMC13782541" />
         <ref dbname="PMC" dbkey="PMC9279158" />
       </cross_references>
       <additional_fields>
@@ -21226,6 +21251,7 @@
         <ref dbname="PMC" dbkey="PMC11641111" />
         <ref dbname="PMC" dbkey="PMC11687933" />
         <ref dbname="PMC" dbkey="PMC13377184" />
+        <ref dbname="PMC" dbkey="PMC13811353" />
         <ref dbname="PMC" dbkey="PMC9876612" />
       </cross_references>
       <additional_fields>
@@ -21263,6 +21289,7 @@
         <ref dbname="PMC" dbkey="PMC12460890" />
         <ref dbname="PMC" dbkey="PMC13377184" />
         <ref dbname="PMC" dbkey="PMC13484535" />
+        <ref dbname="PMC" dbkey="PMC13742643" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -21318,6 +21345,7 @@
       <cross_references>
         <ref dbname="PMC" dbkey="PMC10306300" />
         <ref dbname="PMC" dbkey="PMC11479675" />
+        <ref dbname="PMC" dbkey="PMC13742643" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -21342,6 +21370,7 @@
         <ref dbname="PMC" dbkey="PMC12977193" />
         <ref dbname="PMC" dbkey="PMC13377184" />
         <ref dbname="PMC" dbkey="PMC13484535" />
+        <ref dbname="PMC" dbkey="PMC13742643" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -21749,6 +21778,7 @@
         <ref dbname="PMC" dbkey="PMC11086901" />
         <ref dbname="PMC" dbkey="PMC11838929" />
         <ref dbname="PMC" dbkey="PMC13452021" />
+        <ref dbname="PMC" dbkey="PMC13791837" />
         <ref dbname="PMC" dbkey="PMC4801060" />
         <ref dbname="PMC" dbkey="PMC5706401" />
         <ref dbname="PMC" dbkey="PMC5992755" />
@@ -21849,6 +21879,8 @@
         <ref dbname="PMC" dbkey="PMC13530231" />
         <ref dbname="PMC" dbkey="PMC13557549" />
         <ref dbname="PMC" dbkey="PMC13577902" />
+        <ref dbname="PMC" dbkey="PMC13742611" />
+        <ref dbname="PMC" dbkey="PMC13780700" />
         <ref dbname="PMC" dbkey="PMC5706401" />
         <ref dbname="PMC" dbkey="PMC6132187" />
         <ref dbname="PMC" dbkey="PMC6303945" />
@@ -22155,7 +22187,9 @@
         <ref dbname="PMC" dbkey="PMC13681227" />
         <ref dbname="PMC" dbkey="PMC13701836" />
         <ref dbname="PMC" dbkey="PMC13709883" />
+        <ref dbname="PMC" dbkey="PMC13752500" />
         <ref dbname="PMC" dbkey="PMC13760754" />
+        <ref dbname="PMC" dbkey="PMC13802839" />
         <ref dbname="PMC" dbkey="PMC4972188" />
         <ref dbname="PMC" dbkey="PMC5869052" />
         <ref dbname="PMC" dbkey="PMC5973980" />
@@ -22700,6 +22734,7 @@
         <ref dbname="PMC" dbkey="PMC13664771" />
         <ref dbname="PMC" dbkey="PMC13668662" />
         <ref dbname="PMC" dbkey="PMC13734201" />
+        <ref dbname="PMC" dbkey="PMC13742611" />
         <ref dbname="PMC" dbkey="PMC5083142" />
         <ref dbname="PMC" dbkey="PMC5494142" />
         <ref dbname="PMC" dbkey="PMC5783180" />
@@ -24236,6 +24271,7 @@
         <ref dbname="PMC" dbkey="PMC10469413" />
         <ref dbname="PMC" dbkey="PMC12233856" />
         <ref dbname="PMC" dbkey="PMC13489964" />
+        <ref dbname="PMC" dbkey="PMC13778802" />
         <ref dbname="PMC" dbkey="PMC9873574" />
       </cross_references>
       <additional_fields>
@@ -27672,6 +27708,7 @@
         <ref dbname="PMC" dbkey="PMC13504704" />
         <ref dbname="PMC" dbkey="PMC13768592" />
         <ref dbname="PMC" dbkey="PMC13782144" />
+        <ref dbname="PMC" dbkey="PMC13802839" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -27749,6 +27786,20 @@
       <additional_fields>
         <field name="repository">Synapse</field>
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn51188606</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn51196652">
+      <name>0a.MEGATMT-preANDpostTAMPOR_1xCorr_BannerAndROSMAPseparate_proteins(EKC)_NormAbun(EBD).Rdata</name>
+      <description>0a.MEGATMT-preANDpostTAMPOR_1xCorr_BannerAndROSMAPseparate_proteins(EKC)_NormAbun(EBD).Rdata</description>
+      <dates>
+        <date type="submission" value="2023-03-13" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13779293" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn51196652</field>
       </additional_fields>
     </entry>
     <entry id="syn51198355">
@@ -28421,6 +28472,7 @@
         <ref dbname="PMC" dbkey="PMC12660812" />
         <ref dbname="PMC" dbkey="PMC12948943" />
         <ref dbname="PMC" dbkey="PMC13391153" />
+        <ref dbname="PMC" dbkey="PMC13799821" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -28435,6 +28487,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC12405521" />
+        <ref dbname="PMC" dbkey="PMC13799821" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -28450,6 +28503,7 @@
       <cross_references>
         <ref dbname="PMC" dbkey="PMC12405521" />
         <ref dbname="PMC" dbkey="PMC13546343" />
+        <ref dbname="PMC" dbkey="PMC13799821" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -28464,6 +28518,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC12405521" />
+        <ref dbname="PMC" dbkey="PMC13799821" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -28865,6 +28920,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC13275128" />
+        <ref dbname="PMC" dbkey="PMC13801647" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -29377,6 +29433,7 @@
         <ref dbname="PMC" dbkey="PMC13738548" />
         <ref dbname="PMC" dbkey="PMC13748584" />
         <ref dbname="PMC" dbkey="PMC13754597" />
+        <ref dbname="PMC" dbkey="PMC13779340" />
       </cross_references>
       <additional_fields>
         <field name="repository">AD Knowledge Portal</field>
@@ -29429,6 +29486,7 @@
         <ref dbname="PMC" dbkey="PMC13082006" />
         <ref dbname="PMC" dbkey="PMC13337126" />
         <ref dbname="PMC" dbkey="PMC13594174" />
+        <ref dbname="PMC" dbkey="PMC13791837" />
       </cross_references>
       <additional_fields>
         <field name="repository">AD Knowledge Portal</field>
@@ -29455,7 +29513,9 @@
         <ref dbname="PMC" dbkey="PMC13570217" />
         <ref dbname="PMC" dbkey="PMC13577929" />
         <ref dbname="PMC" dbkey="PMC13738548" />
+        <ref dbname="PMC" dbkey="PMC13738942" />
         <ref dbname="PMC" dbkey="PMC13748584" />
+        <ref dbname="PMC" dbkey="PMC13778813" />
       </cross_references>
       <additional_fields>
         <field name="repository">AD Knowledge Portal</field>
@@ -29590,6 +29650,7 @@
         <ref dbname="PMC" dbkey="PMC13279166" />
         <ref dbname="PMC" dbkey="PMC13285033" />
         <ref dbname="PMC" dbkey="PMC13376791" />
+        <ref dbname="PMC" dbkey="PMC13799337" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -29624,6 +29685,20 @@
       <additional_fields>
         <field name="repository">Synapse</field>
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn52339255</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn52339332">
+      <name>10x Multiome</name>
+      <description>10x Multiome</description>
+      <dates>
+        <date type="submission" value="2023-08-24" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13738942" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn52339332</field>
       </additional_fields>
     </entry>
     <entry id="syn52355726">
@@ -29747,6 +29822,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC11237088" />
+        <ref dbname="PMC" dbkey="PMC13779242" />
       </cross_references>
       <additional_fields>
         <field name="repository">AD Knowledge Portal</field>
@@ -30138,6 +30214,20 @@
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn52659564</field>
       </additional_fields>
     </entry>
+    <entry id="syn52663596">
+      <name>Released_LLFS</name>
+      <description>Released_LLFS</description>
+      <dates>
+        <date type="submission" value="2023-10-13" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13762841" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">ELITE Portal</field>
+        <field name="full_dataset_link">https://eliteportal.synapse.org/Explore/Studies/DetailsPage/StudyDetails?studyKey=LLFS</field>
+      </additional_fields>
+    </entry>
     <entry id="syn52669545">
       <name>MC_snRNAseq Manuscript TBD</name>
       <description>MC_snRNAseq Manuscript TBD</description>
@@ -30160,6 +30250,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC13684636" />
+        <ref dbname="PMC" dbkey="PMC13742831" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -30536,6 +30627,20 @@
       <additional_fields>
         <field name="repository">Synapse</field>
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn53065760</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn53124932">
+      <name>Data</name>
+      <description>Data</description>
+      <dates>
+        <date type="submission" value="2023-12-06" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13816444" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn53124932</field>
       </additional_fields>
     </entry>
     <entry id="syn53124971">
@@ -32226,6 +32331,7 @@
         <ref dbname="PMC" dbkey="PMC13185917" />
         <ref dbname="PMC" dbkey="PMC13382969" />
         <ref dbname="PMC" dbkey="PMC13557549" />
+        <ref dbname="PMC" dbkey="PMC13780700" />
         <ref dbname="PMC" dbkey="PMC5893558" />
         <ref dbname="PMC" dbkey="PMC5992755" />
         <ref dbname="PMC" dbkey="PMC6084586" />
@@ -33495,6 +33601,7 @@
         <ref dbname="PMC" dbkey="PMC13622044" />
         <ref dbname="PMC" dbkey="PMC13649572" />
         <ref dbname="PMC" dbkey="PMC13668683" />
+        <ref dbname="PMC" dbkey="PMC13738942" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -33655,6 +33762,7 @@
         <ref dbname="PMC" dbkey="PMC11923173" />
         <ref dbname="PMC" dbkey="PMC12443385" />
         <ref dbname="PMC" dbkey="PMC13211444" />
+        <ref dbname="PMC" dbkey="PMC13805164" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -34078,6 +34186,7 @@
         <ref dbname="PMC" dbkey="PMC12961527" />
         <ref dbname="PMC" dbkey="PMC13404583" />
         <ref dbname="PMC" dbkey="PMC13408835" />
+        <ref dbname="PMC" dbkey="PMC13796929" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -36746,6 +36855,20 @@
         <field name="full_dataset_link">https://genie.synapse.org/Data%20Releases</field>
       </additional_fields>
     </entry>
+    <entry id="syn68755624">
+      <name>1. Count matrices (post-QC)</name>
+      <description>1. Count matrices (post-QC)</description>
+      <dates>
+        <date type="submission" value="2025-07-24" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13779242" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn68755624</field>
+      </additional_fields>
+    </entry>
     <entry id="syn68791943">
       <name>CA274499-38585922_all_imaging_human</name>
       <description>CA274499-38585922_all_imaging_human</description>
@@ -39250,6 +39373,20 @@
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn75066676</field>
       </additional_fields>
     </entry>
+    <entry id="syn75111577">
+      <name>2026 TREM2.HSSvsR47H manuscript</name>
+      <description>2026 TREM2.HSSvsR47H manuscript</description>
+      <dates>
+        <date type="submission" value="2026-05-20" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13792969" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn75111577</field>
+      </additional_fields>
+    </entry>
     <entry id="syn7511263">
       <name>C4 Data</name>
       <description>C4 Data</description>
@@ -39554,6 +39691,20 @@
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn77027874</field>
       </additional_fields>
     </entry>
+    <entry id="syn77038910">
+      <name>ARF4mouseRNA-seq</name>
+      <description>ARF4mouseRNA-seq</description>
+      <dates>
+        <date type="submission" value="2026-08-24" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13742831" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn77038910</field>
+      </additional_fields>
+    </entry>
     <entry id="syn77214713">
       <name>scripts.zip</name>
       <description>scripts.zip</description>
@@ -39566,6 +39717,20 @@
       <additional_fields>
         <field name="repository">Synapse</field>
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn77214713</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn78096899">
+      <name>Seq-o-Matic paper</name>
+      <description>Seq-o-Matic paper</description>
+      <dates>
+        <date type="submission" value="2026-10-18" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13738494" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn78096899</field>
       </additional_fields>
     </entry>
     <entry id="syn7818379">
