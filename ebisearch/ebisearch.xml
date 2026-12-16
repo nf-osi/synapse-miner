@@ -2,9 +2,9 @@
 <database>
   <name>Sage Bionetworks Synapse</name>
   <description>Datasets available via Synapse, the Sage Bionetworks data sharing platform</description>
-  <release>2026-12-08</release>
-  <release_date>2026-12-08</release_date>
-  <entry_count>2699</entry_count>
+  <release>2026-12-16</release>
+  <release_date>2026-12-16</release_date>
+  <entry_count>2704</entry_count>
   <entries>
     <entry id="syn10003873">
       <name>pcawg-3.gene.fusions.V1.tsv.gz</name>
@@ -12590,6 +12590,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC11802304" />
+        <ref dbname="PMC" dbkey="PMC13844494" />
         <ref dbname="PMC" dbkey="PMC8405782" />
       </cross_references>
       <additional_fields>
@@ -16552,6 +16553,7 @@
         <ref dbname="PMC" dbkey="PMC13548858" />
         <ref dbname="PMC" dbkey="PMC13550776" />
         <ref dbname="PMC" dbkey="PMC13625320" />
+        <ref dbname="PMC" dbkey="PMC13845317" />
         <ref dbname="PMC" dbkey="PMC4476175" />
         <ref dbname="PMC" dbkey="PMC4735733" />
         <ref dbname="PMC" dbkey="PMC4801060" />
@@ -22757,6 +22759,7 @@
         <ref dbname="PMC" dbkey="PMC13734201" />
         <ref dbname="PMC" dbkey="PMC13742611" />
         <ref dbname="PMC" dbkey="PMC13803390" />
+        <ref dbname="PMC" dbkey="PMC13845317" />
         <ref dbname="PMC" dbkey="PMC5083142" />
         <ref dbname="PMC" dbkey="PMC5494142" />
         <ref dbname="PMC" dbkey="PMC5783180" />
@@ -27312,6 +27315,7 @@
         <ref dbname="PMC" dbkey="PMC11218415" />
         <ref dbname="PMC" dbkey="PMC12237611" />
         <ref dbname="PMC" dbkey="PMC12632898" />
+        <ref dbname="PMC" dbkey="PMC13845182" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -28190,6 +28194,7 @@
         <ref dbname="PMC" dbkey="PMC13696731" />
         <ref dbname="PMC" dbkey="PMC13742271" />
         <ref dbname="PMC" dbkey="PMC13754616" />
+        <ref dbname="PMC" dbkey="PMC13826686" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -28752,6 +28757,7 @@
       </dates>
       <cross_references>
         <ref dbname="PMC" dbkey="PMC11684814" />
+        <ref dbname="PMC" dbkey="PMC13846717" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -31757,6 +31763,7 @@
         <ref dbname="PMC" dbkey="PMC13193020" />
         <ref dbname="PMC" dbkey="PMC13315698" />
         <ref dbname="PMC" dbkey="PMC13614957" />
+        <ref dbname="PMC" dbkey="PMC13844871" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -33715,6 +33722,7 @@
         <ref dbname="PMC" dbkey="PMC11218415" />
         <ref dbname="PMC" dbkey="PMC12237611" />
         <ref dbname="PMC" dbkey="PMC12632898" />
+        <ref dbname="PMC" dbkey="PMC13845182" />
       </cross_references>
       <additional_fields>
         <field name="repository">Synapse</field>
@@ -39688,6 +39696,62 @@
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn76308124</field>
       </additional_fields>
     </entry>
+    <entry id="syn76450542">
+      <name>EPOCH</name>
+      <description>EPOCH</description>
+      <dates>
+        <date type="submission" value="2026-07-27" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13826777" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn76450542</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn76489398">
+      <name>ROSMAP_glycoQTL</name>
+      <description>ROSMAP_glycoQTL</description>
+      <dates>
+        <date type="submission" value="2026-07-29" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13826695" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn76489398</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn76490205">
+      <name>ROSMAP_glycoQTL</name>
+      <description>ROSMAP_glycoQTL</description>
+      <dates>
+        <date type="submission" value="2026-07-29" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13826695" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn76490205</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn76495192">
+      <name>ROSMAP_glycoQTL</name>
+      <description>ROSMAP_glycoQTL</description>
+      <dates>
+        <date type="submission" value="2026-07-29" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13826695" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn76495192</field>
+      </additional_fields>
+    </entry>
     <entry id="syn76908324">
       <name>MSB-2026-13666</name>
       <description>MSB-2026-13666</description>
@@ -39700,6 +39764,20 @@
       <additional_fields>
         <field name="repository">Synapse</field>
         <field name="full_dataset_link">https://www.synapse.org/Synapse/syn76908324</field>
+      </additional_fields>
+    </entry>
+    <entry id="syn76978137">
+      <name>SNCA-targeted transcript isoform sequencing via MAS-Iso-seq</name>
+      <description>SNCA-targeted transcript isoform sequencing via MAS-Iso-seq</description>
+      <dates>
+        <date type="submission" value="2026-08-20" />
+      </dates>
+      <cross_references>
+        <ref dbname="PMC" dbkey="PMC13845182" />
+      </cross_references>
+      <additional_fields>
+        <field name="repository">Synapse</field>
+        <field name="full_dataset_link">https://www.synapse.org/Synapse/syn76978137</field>
       </additional_fields>
     </entry>
     <entry id="syn77027835">
