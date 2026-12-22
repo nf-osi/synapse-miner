@@ -1,4 +1,7 @@
 {
-  "last_processed_pmc_id": "PMC13847712",
-  "updated_at": "2026-12-15T16:08:15.307135"
+  "last_processed_pmc_id": "PMC13874619",
+  "updated_at": "2026-12-22T03:22:06.160005",
+  "failed_files": {
+    "PMC13850001_PMC13860000.xml.gz": 1
+  }
 }
